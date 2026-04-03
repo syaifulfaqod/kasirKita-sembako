@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kasir Kita</title>
+  <script type="module" crossorigin src="./assets/index-DMHWgMwv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ChWq5EVu.css">
+</head>
+
+<body>
+    <div id="root"></div>
+    <script>
+        window.onerror = function (message, source, lineno, colno, error) {
+            const errorDiv = document.createElement('div');
+            errorDiv.style.position = 'fixed';
+            errorDiv.style.top = '0';
+            errorDiv.style.left = '0';
+            errorDiv.style.width = '100%';
+            errorDiv.style.height = '100%';
+            errorDiv.style.backgroundColor = 'white';
+            errorDiv.style.color = 'red';
+            errorDiv.style.zIndex = '9999';
+            errorDiv.style.padding = '20px';
+            errorDiv.style.overflow = 'auto';
+            errorDiv.innerHTML = `<h1>Global Error</h1><p>${message}</p><p>${source}:${lineno}:${colno}</p><pre>${error && error.stack}</pre>`;
+            document.body.appendChild(errorDiv);
+        };
+        window.onunhandledrejection = function (event) {
+            const errorDiv = document.createElement('div');
+            errorDiv.style.position = 'fixed';
+            errorDiv.style.top = '0';
+            errorDiv.style.left = '0';
+            errorDiv.style.width = '100%';
+            errorDiv.style.height = '100%';
+            errorDiv.style.backgroundColor = 'white';
+            errorDiv.style.color = 'red';
+            errorDiv.style.zIndex = '9999';
+            errorDiv.style.padding = '20px';
+            errorDiv.style.overflow = 'auto';
+            errorDiv.innerHTML = `<h1>Unhandled Rejection</h1><p>${event.reason}</p>`;
+            document.body.appendChild(errorDiv);
+        };
+    </script>
+</body>
+
+</html>

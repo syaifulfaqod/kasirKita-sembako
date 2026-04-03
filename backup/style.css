@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #2563EB;
+    /* Royal Blue */
+    --hover-color: #1D4ED8;
+    /* Darker Blue */
+    --bg-color: #F3F4F6;
+    /* Light Grayish Blue */
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --text-main: #1F2937;
+    /* Dark Gray */
+    --text-secondary: #6B7280;
+    /* Medium Gray */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--bg-color);
+    /* Simple solid background */
+}
+
+/* Glass Card */
+.glass-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    width: 400px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+}
+
+.logo-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(37, 99, 235, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 24px;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* Google Button */
+.google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 12px 24px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    /* Added bottom margin */
+}
+
+.google-btn:hover {
+    background: #F9FAFB;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.google-icon-wrapper {
+    margin-right: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.google-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.btn-text {
+    color: var(--text-main);
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.footer-text {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+/* Mode Selection Styles */
+.mode-selection-container {
+    display: none;
+    /* Initially hidden */
+}
+
+.mode-header {
+    background: var(--primary-color);
+    padding: 24px;
+    border-radius: 20px 20px 0 0;
+    /* Rounded top corners only if card style is different, but here we can just style the card */
+    margin: -40px -40px 30px -40px;
+    /* Counteract card padding */
+    color: white;
+}
+
+.mode-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.mode-header p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.mode-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mode-card-btn {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    /* For anchor tags if used */
+    color: inherit;
+    position: relative;
+    overflow: hidden;
+}
+
+.mode-card-btn:hover {
+    border-color: var(--primary-color);
+    background: #F8FAFC;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+}
+
+.mode-card-btn.owner {
+    background: linear-gradient(to right, #2563EB, #4F46E5);
+    border: none;
+    color: white;
+}
+
+.mode-card-btn.owner:hover {
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
+}
+
+.mode-card-btn.owner .mode-icon {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.mode-card-btn.owner .mode-info h3,
+.mode-card-btn.owner .mode-info p {
+    color: white;
+}
+
+.mode-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #EFF6FF;
+    color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 16px;
+    flex-shrink: 0;
+}
+
+.mode-info {
+    flex-grow: 1;
+}
+
+.mode-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 2px;
+    color: var(--text-main);
+}
+
+.mode-info p {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 0;
+}
+
+.arrow-icon {
+    margin-left: 10px;
+    opacity: 0.5;
+}
+
+.logout-link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 25px;
+    color: #9CA3AF;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.logout-link:hover {
+    color: var(--text-secondary);
+}
+
+.logout-link svg {
+    margin-right: 6px;
+}

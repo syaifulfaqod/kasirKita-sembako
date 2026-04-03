@@ -1,0 +1,10 @@
+{
+  "appId": "com.kasirkita.app",
+  "appName": "KasirKita",
+  "webDir": "dist",
+  "server": {
+    "allowNavigation": [
+      "*"
+    ]
+  }
+}
